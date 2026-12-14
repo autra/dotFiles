@@ -2,6 +2,7 @@
 
 {
   home.packages = with pkgs; [
+    nixpkgs-review
     nix-index
     nix-inspect
     nix-update
